@@ -14,7 +14,7 @@ session_start();
     ?>
         <form action="<?php htmlspecialchars($_SERVER["PHP_SELF"])?>" method= "post">
         <label>username :</label><br>
-        <input type="text" name="username" value="<?php echo isset($_POST['username']) ? htmlspecialchars($_POST['username']) : ''; ?>"><br>
+        <input autocomplete= "off" autofocus type="text" name="username" value="<?php echo isset($_POST['username']) ? htmlspecialchars($_POST['username']) : ''; ?>"><br>
         <label>password :</label><br>
         <input type="password" value= "<?php echo isset($_POST["password"]) ? htmlspecialchars($_POST["password"]) : ''; ?>" name="password"><br>
         <input type="submit" value= "login" name= "login" >
