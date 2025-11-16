@@ -18,7 +18,7 @@ session_start();
         <form action="<?php htmlspecialchars($_SERVER["PHP_SELF"])?>" method= "post">
             <div class="mb-3">
                 <label  for="exampleInputEmail1" class="form-label">username :</label><br>
-                <input class="form-control" id="exampleInputEmail1" autocomplete= "off" autofocus type="text" name="username" value="<?php echo isset($_POST['username']) ? htmlspecialchars($_POST['username']) : ''; ?>"><br>
+                <input class="form-control" id="exampleInputEmail1" autocomplete= "on" autofocus type="text" name="username" value="<?php echo isset($_POST['username']) ? htmlspecialchars($_POST['username']) : ''; ?>"><br>
             </div>
             <div class="mb-3">
                 <label for="exampleInputPassword1" class="form-label">password :</label><br>
