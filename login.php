@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST"){
        $pattern = "/^[\w._-]{8,}$/";
         if((filter_input(INPUT_POST, "username", FILTER_VALIDATE_EMAIL)) && preg_match($pattern,$_POST["password"])){
         $_SESSION["username"]= $_POST["username"];
-        $_SESSION["password"]= $_POST["password"];
+        $_SESSION["password"]= password_hash($_POST["password"], PASSWORD_DEFAULT);
         header("Location: logout.php");
         }
         else{
